@@ -1,21 +1,97 @@
-# Project 3: Spots
+# 🌟 Project 3: Spots
 
-### Overview  
+## 👩🏽‍💻 About the Project
 
-* Intro  
-* Figma  
-* Images  
-  
-**Intro**
-  
-This project is made so all the elements are displayed correctly on popular screen sizes. We recommend investing more time in completing this project, since it's more difficult than previous ones.  
-  
-**Figma**  
-  
-* [Link to the project on Figma](https://www.figma.com/file/BBNm2bC3lj8QQMHlnqRsga/Sprint-3-Project-%E2%80%94-Spots?type=design&node-id=2%3A60&mode=design&t=afgNFybdorZO6cQo-1)
-  
-**Images**  
-  
-The way you'll do this at work is by exporting images directly from Figma — we recommend doing that to practice more. Don't forget to optimize them [here](https://tinypng.com/), so your project loads faster. 
-  
-Good luck and have fun!
+Welcome to Spots! 📸✨
+
+Spots is a responsive web development project
+created as part of my TripleTen Software
+Engineering program.
+
+The goal is to build a beautiful, user-friendly
+webpage that looks great on different screen sizes.
+
+This project helps me practice my HTML, CSS,
+and responsive web design skills. 💻
+
+## 🚀 Project Features
+
+✨ Clean and organized webpage layout
+
+📱 Responsive design for different screen sizes
+
+🎨 Modern styling based on a Figma design
+
+🖼️ Images and visual elements
+
+💻 Structured HTML and CSS
+
+## 🛠️ Technologies Used
+
+- 🌐 HTML5
+- 🎨 CSS3
+- 📱 Responsive Web Design
+- 🖌️ Figma
+- 💻 Visual Studio Code
+- 🐙 Git & GitHub
+
+## 🎨 Project Design
+
+The design for this project was provided
+through Figma.
+
+The goal is to recreate the design as
+accurately as possible while making sure
+the webpage works on different devices.
+
+## 📚 What I'm Learning
+
+Through this project, I'm developing
+my skills in:
+
+✅ Writing organized HTML
+
+✅ Styling webpages with CSS
+
+✅ Creating responsive layouts
+
+✅ Working with Git and GitHub
+
+✅ Following professional design layouts
+
+✅ Improving my problem-solving skills
+
+## 🔮 Future Improvements
+
+As I continue developing this project,
+I hope to:
+
+- ✨ Improve the overall design
+- 📱 Enhance mobile responsiveness
+- 🎨 Add more styling details
+- 🚀 Continue improving the user experience
+
+## 👑 About the Developer
+
+**Amy LaKeshia Kenebrew**
+
+👩🏽‍💻 Aspiring Software Engineer
+
+🎓 TripleTen Student
+
+💖 Passionate about learning technology,
+building websites, and creating beautiful designs.
+
+Every project is another step toward
+becoming a successful software engineer!
+
+## 💕 Final Thoughts
+
+Learning to code is a journey, and every
+line of code brings me closer to my goals.
+
+🌟 Dream Big.
+💻 Code Boldly.
+🚀 Never Stop Learning.
+
+Made with 💖 by Amy LaKeshia Kenebrew.
